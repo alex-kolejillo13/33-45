@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4 — Smart Mixing
+- Local compatibility scoring, analog pitch-aware tonal estimates and mix memory.
+- Collection discovery, smart live ordering and historical transition ratings.
+- Safer form actions and session selection.
+
 ## v0.3 — Live Performance
 - Enhanced live booth, manual deck tracking and session timing.
 - Quick search, cue selection, pitch tools, markers and keyboard shortcuts.
